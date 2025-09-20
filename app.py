@@ -25,12 +25,3 @@ def scan(code_id):
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
 
-
-git init
-git add .
-git commit -m "Dynamic DataMatrix demo"
-git branch -M main
-git remote add origin https://github.com/sako0429/dynamicdm.git
-git push -u origin main
-git config --global user.email "sako042919@gmail.com"   # (or whatever email you use for GitHub)
-git config --global user.name "sako0429"
